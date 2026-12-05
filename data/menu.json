@@ -1,0 +1,874 @@
+{
+  "v": 1,
+  "source": "demo",
+  "currency": "IQD",
+  "generated_at": 1792359721934,
+  "updated_at": 1792359721934,
+  "menu_since": 1775079721934,
+  "head_change_price": 5000,
+  "categories": [
+    {
+      "id": "019b76da-a800-7946-a7fa-759c6aed35b6",
+      "name_ar": "مشروبات ساخنة",
+      "name_en": "Hot drinks",
+      "color": 4287458915,
+      "sort": 0,
+      "photo": "turkish-coffee-pour"
+    },
+    {
+      "id": "019b76da-a800-7c6f-90f2-1f25f1a5e95f",
+      "name_ar": "مشروبات باردة",
+      "name_en": "Cold drinks",
+      "color": 4283417591,
+      "sort": 1,
+      "photo": "lemon-mint-pour"
+    },
+    {
+      "id": "019b76da-a800-7d22-b0c2-3380d2397f12",
+      "name_ar": "حلويات وأكل خفيف",
+      "name_en": "Sweets & snacks",
+      "color": 4294948685,
+      "sort": 2,
+      "photo": "desserts"
+    },
+    {
+      "id": "019b76da-a800-71d7-9087-4e0173b1d7c7",
+      "name_ar": "أراكيل",
+      "name_en": "Hookah",
+      "color": 4287985101,
+      "sort": 3,
+      "photo": "hookah-hero"
+    }
+  ],
+  "items": [
+    {
+      "id": "019b76da-a800-752d-afeb-b9e7cc7088bd",
+      "category_id": "019b76da-a800-7946-a7fa-759c6aed35b6",
+      "name_ar": "شاي عراقي",
+      "name_en": "Iraqi tea",
+      "price": 1000,
+      "is_hookah": false,
+      "requires_flavor": false,
+      "sold_out": false,
+      "sort": 0,
+      "created_at": 1775079721934,
+      "station": "bar",
+      "desc_ar": "استكان مهيّل على الفحم",
+      "photo": "hero-tea-pour"
+    },
+    {
+      "id": "019b76da-a800-79f5-8986-25ef652ddc85",
+      "category_id": "019b76da-a800-7946-a7fa-759c6aed35b6",
+      "name_ar": "شاي كجرات",
+      "name_en": "Hibiscus tea",
+      "price": 1500,
+      "is_hookah": false,
+      "requires_flavor": false,
+      "sold_out": false,
+      "sort": 1,
+      "created_at": 1775079721934,
+      "station": "bar",
+      "desc_ar": "كجرات حامض، حار أو بارد",
+      "photo": "karkade-tea"
+    },
+    {
+      "id": "019b76da-a800-7129-982a-9babcf866f39",
+      "category_id": "019b76da-a800-7946-a7fa-759c6aed35b6",
+      "name_ar": "قهوة عربية",
+      "name_en": "Arabic coffee",
+      "price": 2000,
+      "is_hookah": false,
+      "requires_flavor": false,
+      "sold_out": false,
+      "sort": 2,
+      "created_at": 1775079721934,
+      "station": "bar",
+      "desc_ar": "دلّة مع هيل وتمر",
+      "photo": "arabic-coffee"
+    },
+    {
+      "id": "019b76da-a800-7a5b-a2e1-fe9154eaaeab",
+      "category_id": "019b76da-a800-7946-a7fa-759c6aed35b6",
+      "name_ar": "قهوة تركية",
+      "name_en": "Turkish coffee",
+      "price": 2500,
+      "is_hookah": false,
+      "requires_flavor": false,
+      "sold_out": false,
+      "sort": 3,
+      "created_at": 1775079721934,
+      "station": "bar",
+      "desc_ar": "على الرمل، وسط أو زيادة",
+      "photo": "turkish-coffee-pour"
+    },
+    {
+      "id": "019b76da-a800-7683-9fac-b5e5b3bfb1f3",
+      "category_id": "019b76da-a800-7946-a7fa-759c6aed35b6",
+      "name_ar": "نسكافيه",
+      "name_en": "Nescafé",
+      "price": 3000,
+      "is_hookah": false,
+      "requires_flavor": false,
+      "sold_out": false,
+      "sort": 4,
+      "created_at": 1775079721934,
+      "station": "bar",
+      "desc_ar": "بالحليب، ناعم ودافي",
+      "photo": "latte-art"
+    },
+    {
+      "id": "019b76da-a800-7958-a9ac-fe62d68336e8",
+      "category_id": "019b76da-a800-7946-a7fa-759c6aed35b6",
+      "name_ar": "اسبريسو",
+      "name_en": "Espresso",
+      "price": 3000,
+      "is_hookah": false,
+      "requires_flavor": false,
+      "sold_out": false,
+      "sort": 5,
+      "created_at": 1775079721934,
+      "station": "bar",
+      "desc_ar": "شوت مركّز، دبل حسب الطلب",
+      "photo": "espresso"
+    },
+    {
+      "id": "019b76da-a800-7f77-807f-c6719ff5ab07",
+      "category_id": "019b76da-a800-7946-a7fa-759c6aed35b6",
+      "name_ar": "كابتشينو",
+      "name_en": "Cappuccino",
+      "price": 4000,
+      "is_hookah": false,
+      "requires_flavor": false,
+      "sold_out": false,
+      "sort": 6,
+      "created_at": 1775079721934,
+      "station": "bar",
+      "desc_ar": "رغوة كثيفة ورشّة كاكاو",
+      "photo": "latte-art"
+    },
+    {
+      "id": "019b76da-a800-797a-9796-77a4da4326ca",
+      "category_id": "019b76da-a800-7946-a7fa-759c6aed35b6",
+      "name_ar": "لاتيه",
+      "name_en": "Latte",
+      "price": 4500,
+      "is_hookah": false,
+      "requires_flavor": false,
+      "sold_out": false,
+      "sort": 7,
+      "created_at": 1775079721934,
+      "station": "bar",
+      "desc_ar": "حليب عادي، شوفان أو لوز",
+      "photo": "latte-art"
+    },
+    {
+      "id": "019b76da-a800-7e92-99eb-6be4bb9bea42",
+      "category_id": "019b76da-a800-7946-a7fa-759c6aed35b6",
+      "name_ar": "هوت چوكلت",
+      "name_en": "Hot chocolate",
+      "price": 4500,
+      "is_hookah": false,
+      "requires_flavor": false,
+      "sold_out": true,
+      "sort": 8,
+      "created_at": 1775079721934,
+      "station": "bar",
+      "desc_ar": "چوكلت دافي وكريمي",
+      "photo": "hot-chocolate"
+    },
+    {
+      "id": "019b76da-a800-7cc3-a8f1-f38545a81433",
+      "category_id": "019b76da-a800-7c6f-90f2-1f25f1a5e95f",
+      "name_ar": "ماء",
+      "name_en": "Water",
+      "price": 500,
+      "is_hookah": false,
+      "requires_flavor": false,
+      "sold_out": false,
+      "sort": 0,
+      "created_at": 1775079721934,
+      "station": "bar",
+      "desc_ar": "قنينة باردة",
+      "photo": null
+    },
+    {
+      "id": "019b76da-a800-79e5-b4e8-e73fe8931115",
+      "category_id": "019b76da-a800-7c6f-90f2-1f25f1a5e95f",
+      "name_ar": "مشروبات غازية",
+      "name_en": "Soft drink",
+      "price": 1000,
+      "is_hookah": false,
+      "requires_flavor": false,
+      "sold_out": false,
+      "sort": 1,
+      "created_at": 1775079721934,
+      "station": "bar",
+      "desc_ar": "علبة باردة",
+      "photo": null
+    },
+    {
+      "id": "019b76da-a800-7931-aadc-88cbe1c463e1",
+      "category_id": "019b76da-a800-7c6f-90f2-1f25f1a5e95f",
+      "name_ar": "مشروب طاقة",
+      "name_en": "Energy drink",
+      "price": 3000,
+      "is_hookah": false,
+      "requires_flavor": false,
+      "sold_out": false,
+      "sort": 2,
+      "created_at": 1775079721934,
+      "station": "bar",
+      "desc_ar": "علبة باردة",
+      "photo": null
+    },
+    {
+      "id": "019b76da-a800-7228-ae8e-8a9e5018c378",
+      "category_id": "019b76da-a800-7c6f-90f2-1f25f1a5e95f",
+      "name_ar": "آيس لاتيه",
+      "name_en": "Iced latte",
+      "price": 5000,
+      "is_hookah": false,
+      "requires_flavor": false,
+      "sold_out": false,
+      "sort": 3,
+      "created_at": 1792100521934,
+      "station": "bar",
+      "desc_ar": "اسبريسو، حليب، وثلج",
+      "photo": "iced-latte"
+    },
+    {
+      "id": "019b76da-a800-7d70-8b94-442a342c77c0",
+      "category_id": "019b76da-a800-7c6f-90f2-1f25f1a5e95f",
+      "name_ar": "موهيتو",
+      "name_en": "Mojito",
+      "price": 5000,
+      "is_hookah": false,
+      "requires_flavor": false,
+      "sold_out": false,
+      "sort": 4,
+      "created_at": 1775079721934,
+      "station": "bar",
+      "desc_ar": "نعناع، ليمون وصودا",
+      "photo": "mojito"
+    },
+    {
+      "id": "019b76da-a800-7370-953d-7dfe01a4e860",
+      "category_id": "019b76da-a800-7c6f-90f2-1f25f1a5e95f",
+      "name_ar": "ليمون نعناع",
+      "name_en": "Lemon mint",
+      "price": 4000,
+      "is_hookah": false,
+      "requires_flavor": false,
+      "sold_out": false,
+      "sort": 5,
+      "created_at": 1775079721934,
+      "station": "bar",
+      "desc_ar": "ليمون طازج ونعناع مثروم",
+      "photo": "lemon-mint-pour"
+    },
+    {
+      "id": "019b76da-a800-74c1-910f-61135250fb51",
+      "category_id": "019b76da-a800-7c6f-90f2-1f25f1a5e95f",
+      "name_ar": "عصير برتقال طبيعي",
+      "name_en": "Fresh orange juice",
+      "price": 4000,
+      "is_hookah": false,
+      "requires_flavor": false,
+      "sold_out": false,
+      "sort": 6,
+      "created_at": 1775079721934,
+      "station": "bar",
+      "desc_ar": "يتعصر قدامك",
+      "photo": "juice-squeeze"
+    },
+    {
+      "id": "019b76da-a800-78bb-ad59-62b9d455822b",
+      "category_id": "019b76da-a800-7c6f-90f2-1f25f1a5e95f",
+      "name_ar": "ميلك شيك",
+      "name_en": "Milkshake",
+      "price": 5000,
+      "is_hookah": false,
+      "requires_flavor": false,
+      "sold_out": false,
+      "sort": 7,
+      "created_at": 1775079721934,
+      "station": "bar",
+      "desc_ar": "فانيلا، چوكلت أو فراولة",
+      "photo": null
+    },
+    {
+      "id": "019b76da-a800-72b4-a92a-d7766db13ac4",
+      "category_id": "019b76da-a800-7d22-b0c2-3380d2397f12",
+      "name_ar": "كرواسون",
+      "name_en": "Croissant",
+      "price": 2500,
+      "is_hookah": false,
+      "requires_flavor": false,
+      "sold_out": false,
+      "sort": 0,
+      "created_at": 1775079721934,
+      "station": "kitchen",
+      "desc_ar": "طازج كل صبح",
+      "photo": "croissant"
+    },
+    {
+      "id": "019b76da-a800-7a27-a2d2-dfbdbb029677",
+      "category_id": "019b76da-a800-7d22-b0c2-3380d2397f12",
+      "name_ar": "بطاطا",
+      "name_en": "Fries",
+      "price": 3000,
+      "is_hookah": false,
+      "requires_flavor": false,
+      "sold_out": false,
+      "sort": 1,
+      "created_at": 1775079721934,
+      "station": "kitchen",
+      "desc_ar": "مقلية ومقرمشة",
+      "photo": null
+    },
+    {
+      "id": "019b76da-a800-7190-b303-685ebd25ef00",
+      "category_id": "019b76da-a800-7d22-b0c2-3380d2397f12",
+      "name_ar": "كيك",
+      "name_en": "Cake",
+      "price": 3500,
+      "is_hookah": false,
+      "requires_flavor": false,
+      "sold_out": false,
+      "sort": 2,
+      "created_at": 1775079721934,
+      "station": "kitchen",
+      "desc_ar": "شريحة اليوم",
+      "photo": "sponge-cake"
+    },
+    {
+      "id": "019b76da-a800-775d-9d32-fa9bf3b4c8ed",
+      "category_id": "019b76da-a800-7d22-b0c2-3380d2397f12",
+      "name_ar": "تشيز كيك",
+      "name_en": "Cheesecake",
+      "price": 5000,
+      "is_hookah": false,
+      "requires_flavor": false,
+      "sold_out": false,
+      "sort": 3,
+      "created_at": 1775079721934,
+      "station": "kitchen",
+      "desc_ar": "بالتوت",
+      "photo": "cheesecake"
+    },
+    {
+      "id": "019b76da-a800-74f9-b13b-e833a5bdd429",
+      "category_id": "019b76da-a800-71d7-9087-4e0173b1d7c7",
+      "name_ar": "أركيلة عادية",
+      "name_en": "Regular hookah",
+      "price": 7000,
+      "is_hookah": true,
+      "requires_flavor": true,
+      "sold_out": false,
+      "sort": 0,
+      "created_at": 1775079721934,
+      "station": "hookah",
+      "desc_ar": "نكهة وحدة على كيفك",
+      "photo": "hookah-hero"
+    },
+    {
+      "id": "019b76da-a800-7b08-8ad9-e06ad7d537f8",
+      "category_id": "019b76da-a800-71d7-9087-4e0173b1d7c7",
+      "name_ar": "أركيلة بريميوم",
+      "name_en": "Premium hookah",
+      "price": 12000,
+      "is_hookah": true,
+      "requires_flavor": true,
+      "sold_out": false,
+      "sort": 1,
+      "created_at": 1775079721934,
+      "station": "hookah",
+      "desc_ar": "Love 66 أو Blue Mist",
+      "photo": "hookah-coals"
+    },
+    {
+      "id": "019b76da-a800-765a-90d3-1458305a3cca",
+      "category_id": "019b76da-a800-71d7-9087-4e0173b1d7c7",
+      "name_ar": "رأس فواكه",
+      "name_en": "Fruit head",
+      "price": 15000,
+      "is_hookah": true,
+      "requires_flavor": true,
+      "sold_out": false,
+      "sort": 2,
+      "created_at": 1775079721934,
+      "station": "hookah",
+      "desc_ar": "رأس فاكهة طبيعي",
+      "photo": "fruit-head-hookah"
+    }
+  ],
+  "variants": [
+    {
+      "id": "019b76da-a800-78cb-8b0e-5365d2e9955b",
+      "item_id": "019b76da-a800-7a5b-a2e1-fe9154eaaeab",
+      "name_ar": "فنجان واحد",
+      "name_en": "Single",
+      "price": 2500,
+      "sort": 0
+    },
+    {
+      "id": "019b76da-a800-711e-8c24-f9fc8f75a12e",
+      "item_id": "019b76da-a800-7a5b-a2e1-fe9154eaaeab",
+      "name_ar": "دبل",
+      "name_en": "Double",
+      "price": 3500,
+      "sort": 1
+    }
+  ],
+  "modifier_groups": [
+    {
+      "id": "019b76da-a800-7020-a4fb-90f2b3c4af50",
+      "name_ar": "السكر",
+      "name_en": "Sugar",
+      "min": 1,
+      "max": 1,
+      "sort": 0
+    },
+    {
+      "id": "019b76da-a800-7cd9-ac43-1057705bf589",
+      "name_ar": "الحليب",
+      "name_en": "Milk",
+      "min": 0,
+      "max": 1,
+      "sort": 1
+    },
+    {
+      "id": "019b76da-a800-7e71-ac96-299ba16b5261",
+      "name_ar": "إضافات",
+      "name_en": "Extras",
+      "min": 0,
+      "max": 2,
+      "sort": 2
+    },
+    {
+      "id": "019b76da-a800-7f5c-be87-19823022748c",
+      "name_ar": "الأركيلة",
+      "name_en": "Hookah",
+      "min": 0,
+      "max": 2,
+      "sort": 3
+    }
+  ],
+  "modifiers": [
+    {
+      "id": "019b76da-a800-77d8-92b4-1a2629c7de48",
+      "group_id": "019b76da-a800-7020-a4fb-90f2b3c4af50",
+      "name_ar": "بدون",
+      "name_en": "No sugar",
+      "price_delta": 0,
+      "sort": 0
+    },
+    {
+      "id": "019b76da-a800-7926-baea-2438b152cc16",
+      "group_id": "019b76da-a800-7020-a4fb-90f2b3c4af50",
+      "name_ar": "قليل",
+      "name_en": "Light",
+      "price_delta": 0,
+      "sort": 1
+    },
+    {
+      "id": "019b76da-a800-7a91-ba5f-73fb3f88dae1",
+      "group_id": "019b76da-a800-7020-a4fb-90f2b3c4af50",
+      "name_ar": "وسط",
+      "name_en": "Medium",
+      "price_delta": 0,
+      "sort": 2
+    },
+    {
+      "id": "019b76da-a800-7500-8c99-f9f25ed826b0",
+      "group_id": "019b76da-a800-7020-a4fb-90f2b3c4af50",
+      "name_ar": "زيادة",
+      "name_en": "Extra",
+      "price_delta": 0,
+      "sort": 3
+    },
+    {
+      "id": "019b76da-a800-75b7-8450-5c0d58d30127",
+      "group_id": "019b76da-a800-7cd9-ac43-1057705bf589",
+      "name_ar": "عادي",
+      "name_en": "Regular",
+      "price_delta": 0,
+      "sort": 0
+    },
+    {
+      "id": "019b76da-a800-79fb-a60f-0ca9e9ff64eb",
+      "group_id": "019b76da-a800-7cd9-ac43-1057705bf589",
+      "name_ar": "شوفان",
+      "name_en": "Oat",
+      "price_delta": 1000,
+      "sort": 1
+    },
+    {
+      "id": "019b76da-a800-7382-b6d5-44a86e5a80f2",
+      "group_id": "019b76da-a800-7cd9-ac43-1057705bf589",
+      "name_ar": "لوز",
+      "name_en": "Almond",
+      "price_delta": 1000,
+      "sort": 2
+    },
+    {
+      "id": "019b76da-a800-7e92-a70f-1eec3a53b782",
+      "group_id": "019b76da-a800-7e71-ac96-299ba16b5261",
+      "name_ar": "شوت إضافي",
+      "name_en": "Extra shot",
+      "price_delta": 1000,
+      "sort": 0
+    },
+    {
+      "id": "019b76da-a800-765d-bfda-261bf026350d",
+      "group_id": "019b76da-a800-7e71-ac96-299ba16b5261",
+      "name_ar": "كريمة",
+      "name_en": "Cream",
+      "price_delta": 500,
+      "sort": 1
+    },
+    {
+      "id": "019b76da-a800-7c52-90fb-4530a25e8cc2",
+      "group_id": "019b76da-a800-7f5c-be87-19823022748c",
+      "name_ar": "خفيفة",
+      "name_en": "Light",
+      "price_delta": 0,
+      "sort": 0
+    },
+    {
+      "id": "019b76da-a800-79b1-8da2-99d383df0041",
+      "group_id": "019b76da-a800-7f5c-be87-19823022748c",
+      "name_ar": "ثقيلة",
+      "name_en": "Strong",
+      "price_delta": 0,
+      "sort": 1
+    },
+    {
+      "id": "019b76da-a800-7b89-bd50-30e3cabb98d9",
+      "group_id": "019b76da-a800-7f5c-be87-19823022748c",
+      "name_ar": "ماء بثلج",
+      "name_en": "Ice water",
+      "price_delta": 0,
+      "sort": 2
+    }
+  ],
+  "item_modifier_groups": [
+    {
+      "item_id": "019b76da-a800-7228-ae8e-8a9e5018c378",
+      "group_id": "019b76da-a800-7cd9-ac43-1057705bf589",
+      "sort": 1
+    },
+    {
+      "item_id": "019b76da-a800-7228-ae8e-8a9e5018c378",
+      "group_id": "019b76da-a800-7e71-ac96-299ba16b5261",
+      "sort": 2
+    },
+    {
+      "item_id": "019b76da-a800-74f9-b13b-e833a5bdd429",
+      "group_id": "019b76da-a800-7f5c-be87-19823022748c",
+      "sort": 3
+    },
+    {
+      "item_id": "019b76da-a800-752d-afeb-b9e7cc7088bd",
+      "group_id": "019b76da-a800-7020-a4fb-90f2b3c4af50",
+      "sort": 0
+    },
+    {
+      "item_id": "019b76da-a800-765a-90d3-1458305a3cca",
+      "group_id": "019b76da-a800-7f5c-be87-19823022748c",
+      "sort": 3
+    },
+    {
+      "item_id": "019b76da-a800-7683-9fac-b5e5b3bfb1f3",
+      "group_id": "019b76da-a800-7020-a4fb-90f2b3c4af50",
+      "sort": 0
+    },
+    {
+      "item_id": "019b76da-a800-7683-9fac-b5e5b3bfb1f3",
+      "group_id": "019b76da-a800-7cd9-ac43-1057705bf589",
+      "sort": 1
+    },
+    {
+      "item_id": "019b76da-a800-78bb-ad59-62b9d455822b",
+      "group_id": "019b76da-a800-7e71-ac96-299ba16b5261",
+      "sort": 2
+    },
+    {
+      "item_id": "019b76da-a800-7958-a9ac-fe62d68336e8",
+      "group_id": "019b76da-a800-7e71-ac96-299ba16b5261",
+      "sort": 2
+    },
+    {
+      "item_id": "019b76da-a800-797a-9796-77a4da4326ca",
+      "group_id": "019b76da-a800-7020-a4fb-90f2b3c4af50",
+      "sort": 0
+    },
+    {
+      "item_id": "019b76da-a800-797a-9796-77a4da4326ca",
+      "group_id": "019b76da-a800-7cd9-ac43-1057705bf589",
+      "sort": 1
+    },
+    {
+      "item_id": "019b76da-a800-797a-9796-77a4da4326ca",
+      "group_id": "019b76da-a800-7e71-ac96-299ba16b5261",
+      "sort": 2
+    },
+    {
+      "item_id": "019b76da-a800-79f5-8986-25ef652ddc85",
+      "group_id": "019b76da-a800-7020-a4fb-90f2b3c4af50",
+      "sort": 0
+    },
+    {
+      "item_id": "019b76da-a800-7a5b-a2e1-fe9154eaaeab",
+      "group_id": "019b76da-a800-7020-a4fb-90f2b3c4af50",
+      "sort": 0
+    },
+    {
+      "item_id": "019b76da-a800-7b08-8ad9-e06ad7d537f8",
+      "group_id": "019b76da-a800-7f5c-be87-19823022748c",
+      "sort": 3
+    },
+    {
+      "item_id": "019b76da-a800-7e92-99eb-6be4bb9bea42",
+      "group_id": "019b76da-a800-7e71-ac96-299ba16b5261",
+      "sort": 2
+    },
+    {
+      "item_id": "019b76da-a800-7f77-807f-c6719ff5ab07",
+      "group_id": "019b76da-a800-7020-a4fb-90f2b3c4af50",
+      "sort": 0
+    },
+    {
+      "item_id": "019b76da-a800-7f77-807f-c6719ff5ab07",
+      "group_id": "019b76da-a800-7cd9-ac43-1057705bf589",
+      "sort": 1
+    },
+    {
+      "item_id": "019b76da-a800-7f77-807f-c6719ff5ab07",
+      "group_id": "019b76da-a800-7e71-ac96-299ba16b5261",
+      "sort": 2
+    }
+  ],
+  "flavors": [
+    {
+      "id": "019b76da-a800-74ab-afd4-cf91a9a0875b",
+      "name_ar": "Blue Mist",
+      "name_en": "Blue Mist",
+      "brand": "Starbuzz",
+      "tags": [
+        "fruit",
+        "mint",
+        "ice"
+      ],
+      "is_premium": true,
+      "extra_price": 3000,
+      "sold_out": false,
+      "created_at": 1792100521934,
+      "color": "#4a7fc1"
+    },
+    {
+      "id": "019b76da-a800-770a-b634-d300cbcd4f7a",
+      "name_ar": "Love 66",
+      "name_en": "Love 66",
+      "brand": "Adalya",
+      "tags": [
+        "fruit",
+        "mint"
+      ],
+      "is_premium": true,
+      "extra_price": 3000,
+      "sold_out": false,
+      "created_at": 1775079721934,
+      "color": "#b23a62"
+    },
+    {
+      "id": "019b76da-a800-798c-bab0-c1967beaf75c",
+      "name_ar": "بطيخ نعناع",
+      "name_en": "Watermelon Mint",
+      "brand": "الفاخر",
+      "tags": [
+        "fruit",
+        "mint"
+      ],
+      "is_premium": false,
+      "extra_price": 0,
+      "sold_out": false,
+      "created_at": 1775079721934,
+      "color": "#d9475a"
+    },
+    {
+      "id": "019b76da-a800-7383-b6ae-488de1d6a973",
+      "name_ar": "بلوبيري",
+      "name_en": "Blueberry",
+      "brand": "مزايا",
+      "tags": [
+        "fruit",
+        "sweet"
+      ],
+      "is_premium": false,
+      "extra_price": 0,
+      "sold_out": true,
+      "created_at": 1775079721934,
+      "color": "#3f4fa0"
+    },
+    {
+      "id": "019b76da-a800-7333-8f86-d139f8fdbfc3",
+      "name_ar": "تفاحتين نخلة",
+      "name_en": "Two Apples",
+      "brand": "نخلة",
+      "tags": [
+        "fruit",
+        "sweet"
+      ],
+      "is_premium": false,
+      "extra_price": 0,
+      "sold_out": false,
+      "created_at": 1775079721934,
+      "color": "#a8323a"
+    },
+    {
+      "id": "019b76da-a800-756a-bd1b-f6181ba6293a",
+      "name_ar": "خوخ",
+      "name_en": "Peach",
+      "brand": "مزايا",
+      "tags": [
+        "fruit",
+        "sweet"
+      ],
+      "is_premium": false,
+      "extra_price": 0,
+      "sold_out": false,
+      "created_at": 1775079721934,
+      "color": "#ef9a62"
+    },
+    {
+      "id": "019b76da-a800-7860-8572-c8665c447670",
+      "name_ar": "علج",
+      "name_en": "Gum",
+      "brand": "مزايا",
+      "tags": [
+        "mint",
+        "sweet"
+      ],
+      "is_premium": false,
+      "extra_price": 0,
+      "sold_out": false,
+      "created_at": 1775079721934,
+      "color": "#d97aa6"
+    },
+    {
+      "id": "019b76da-a800-7f15-979c-56d3549b6965",
+      "name_ar": "عنب نعناع",
+      "name_en": "Grape Mint",
+      "brand": "الفاخر",
+      "tags": [
+        "fruit",
+        "mint"
+      ],
+      "is_premium": false,
+      "extra_price": 0,
+      "sold_out": false,
+      "created_at": 1775079721934,
+      "color": "#6b3fa0"
+    },
+    {
+      "id": "019b76da-a800-7cbd-bcff-ab238e5faacd",
+      "name_ar": "ليمون نعناع",
+      "name_en": "Lemon Mint",
+      "brand": "الفاخر",
+      "tags": [
+        "fruit",
+        "mint"
+      ],
+      "is_premium": false,
+      "extra_price": 0,
+      "sold_out": false,
+      "created_at": 1775079721934,
+      "color": "#e8c547"
+    },
+    {
+      "id": "019b76da-a800-7435-8d26-182f430df8a5",
+      "name_ar": "نعناع",
+      "name_en": "Mint",
+      "brand": "الفاخر",
+      "tags": [
+        "mint"
+      ],
+      "is_premium": false,
+      "extra_price": 0,
+      "sold_out": false,
+      "created_at": 1775079721934,
+      "color": "#7fb69a"
+    }
+  ],
+  "mixes": [
+    {
+      "id": "019b76da-a800-7332-abec-a360dffcef62",
+      "name_ar": "خلطة البيت",
+      "name_en": "House Mix",
+      "is_house_mix": true,
+      "extra_price": 0,
+      "created_at": 1775079721934,
+      "sold_out": false
+    },
+    {
+      "id": "019b76da-a800-7a45-ad1d-cb2347fbedf5",
+      "name_ar": "تفاحتين نعناع",
+      "name_en": "Two Apples Mint",
+      "is_house_mix": false,
+      "extra_price": 0,
+      "created_at": 1775079721934,
+      "sold_out": false
+    }
+  ],
+  "mix_components": [
+    {
+      "mix_id": "019b76da-a800-7332-abec-a360dffcef62",
+      "flavor_id": "019b76da-a800-798c-bab0-c1967beaf75c",
+      "percent_bp": 4000,
+      "sort": 0
+    },
+    {
+      "mix_id": "019b76da-a800-7332-abec-a360dffcef62",
+      "flavor_id": "019b76da-a800-7435-8d26-182f430df8a5",
+      "percent_bp": 3000,
+      "sort": 1
+    },
+    {
+      "mix_id": "019b76da-a800-7332-abec-a360dffcef62",
+      "flavor_id": "019b76da-a800-7cbd-bcff-ab238e5faacd",
+      "percent_bp": 3000,
+      "sort": 2
+    },
+    {
+      "mix_id": "019b76da-a800-7a45-ad1d-cb2347fbedf5",
+      "flavor_id": "019b76da-a800-7333-8f86-d139f8fdbfc3",
+      "percent_bp": 7000,
+      "sort": 0
+    },
+    {
+      "mix_id": "019b76da-a800-7a45-ad1d-cb2347fbedf5",
+      "flavor_id": "019b76da-a800-7435-8d26-182f430df8a5",
+      "percent_bp": 3000,
+      "sort": 1
+    }
+  ],
+  "popular": {
+    "items": [
+      "019b76da-a800-7370-953d-7dfe01a4e860",
+      "019b76da-a800-74c1-910f-61135250fb51",
+      "019b76da-a800-74f9-b13b-e833a5bdd429",
+      "019b76da-a800-752d-afeb-b9e7cc7088bd",
+      "019b76da-a800-775d-9d32-fa9bf3b4c8ed",
+      "019b76da-a800-7a5b-a2e1-fe9154eaaeab"
+    ],
+    "flavors": [
+      "019b76da-a800-7333-8f86-d139f8fdbfc3",
+      "019b76da-a800-7435-8d26-182f430df8a5",
+      "019b76da-a800-7f15-979c-56d3549b6965"
+    ],
+    "mixes": [
+      "019b76da-a800-7332-abec-a360dffcef62"
+    ]
+  }
+}

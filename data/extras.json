@@ -1,0 +1,46 @@
+{
+  "categories": {
+    "مشروبات ساخنة": { "photo": "turkish-coffee-pour" },
+    "مشروبات باردة": { "photo": "lemon-mint-pour" },
+    "حلويات وأكل خفيف": { "photo": "desserts" },
+    "أراكيل": { "photo": "hookah-hero" }
+  },
+  "items": {
+    "شاي عراقي": { "photo": "hero-tea-pour", "desc": "استكان مهيّل على الفحم" },
+    "شاي كجرات": { "photo": "karkade-tea", "desc": "كجرات حامض، حار أو بارد" },
+    "قهوة عربية": { "photo": "arabic-coffee", "desc": "دلّة مع هيل وتمر" },
+    "قهوة تركية": { "photo": "turkish-coffee-pour", "desc": "على الرمل، وسط أو زيادة" },
+    "نسكافيه": { "photo": "latte-art", "desc": "بالحليب، ناعم ودافي" },
+    "اسبريسو": { "photo": "espresso", "desc": "شوت مركّز، دبل حسب الطلب" },
+    "كابتشينو": { "photo": "latte-art", "desc": "رغوة كثيفة ورشّة كاكاو" },
+    "لاتيه": { "photo": "latte-art", "desc": "حليب عادي، شوفان أو لوز" },
+    "هوت چوكلت": { "photo": "hot-chocolate", "desc": "چوكلت دافي وكريمي" },
+    "ماء": { "desc": "قنينة باردة" },
+    "مشروبات غازية": { "desc": "علبة باردة" },
+    "مشروب طاقة": { "desc": "علبة باردة" },
+    "آيس لاتيه": { "photo": "iced-latte", "desc": "اسبريسو، حليب، وثلج" },
+    "موهيتو": { "photo": "mojito", "desc": "نعناع، ليمون وصودا" },
+    "ليمون نعناع": { "photo": "lemon-mint-pour", "desc": "ليمون طازج ونعناع مثروم" },
+    "عصير برتقال طبيعي": { "photo": "juice-squeeze", "desc": "يتعصر قدامك" },
+    "ميلك شيك": { "desc": "فانيلا، چوكلت أو فراولة" },
+    "كرواسون": { "photo": "croissant", "desc": "طازج كل صبح" },
+    "بطاطا": { "desc": "مقلية ومقرمشة" },
+    "كيك": { "photo": "sponge-cake", "desc": "شريحة اليوم" },
+    "تشيز كيك": { "photo": "cheesecake", "desc": "بالتوت" },
+    "أركيلة عادية": { "photo": "hookah-hero", "desc": "نكهة وحدة على كيفك" },
+    "أركيلة بريميوم": { "photo": "hookah-coals", "desc": "Love 66 أو Blue Mist" },
+    "رأس فواكه": { "photo": "fruit-head-hookah", "desc": "رأس فاكهة طبيعي" }
+  },
+  "flavors": {
+    "تفاحتين نخلة": { "color": "#a8323a" },
+    "نعناع": { "color": "#7fb69a" },
+    "عنب نعناع": { "color": "#6b3fa0" },
+    "بطيخ نعناع": { "color": "#d9475a" },
+    "ليمون نعناع": { "color": "#e8c547" },
+    "علج": { "color": "#d97aa6" },
+    "بلوبيري": { "color": "#3f4fa0" },
+    "خوخ": { "color": "#ef9a62" },
+    "Love 66": { "color": "#b23a62" },
+    "Blue Mist": { "color": "#4a7fc1" }
+  }
+}
