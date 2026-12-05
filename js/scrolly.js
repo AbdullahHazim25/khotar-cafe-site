@@ -6,10 +6,13 @@
  * Frames come in ONE pack per scene and screen size (assets/seq/<name>/d.seq
  * = desktop 16:9, m.seq = phone 4:5; format in website/tools/make_seq.py),
  * read while it streams in. The pack is ordered coarse to fine, so a half
- * loaded pack already covers the whole scroll. Frames are decoded off the
- * main thread (createImageBitmap) in a window around the shown frame, and
- * two neighbouring frames are blended by the scroll's fraction, so the
- * motion is smooth even between frames.
+ * loaded pack already covers the whole scroll, and the other scenes' packs
+ * follow one after another once the first is in. Frames are decoded off
+ * the main thread (createImageBitmap) in a window around the shown frame,
+ * and the two decoded frames on either side of the scroll position are
+ * blended by the fraction between them, so the motion is smooth even
+ * between frames — and while a pack is still on its coarse frames. sw.js
+ * keeps the packs on the device between visits.
  *
  * No library. The layout lives in CSS (tall section + sticky stage, only
  * without reduced motion and on screens at least 521 px tall — the same
@@ -143,7 +146,9 @@
         parser.end();
       });
     }).then(function () {
-      if (scene.set === set) scene.retries = 0;
+      if (scene.set !== set) return;
+      scene.retries = 0;
+      prefetchNext();
     }).catch(function (error) {
       if (error && error.name === 'AbortError') return;
       // A missing, broken or cut pack: what arrived stays (else the poster),
@@ -158,6 +163,22 @@
         }, 2000 * Math.pow(3, scene.retries - 1));
       }
     });
+  }
+
+  /**
+   * The next scene's pack follows as soon as one is in (then the next, one
+   * at a time), not only once the scene is near: the hero is read for a
+   * while, and a scene reached before its pack has arrived jumps between
+   * its coarse frames. A scene that gets near first starts on its own.
+   */
+  function prefetchNext() {
+    if (noFrames || paused || !ACTIVE.matches) return;
+    for (var i = 0; i < scenes.length; i++) {
+      var scene = scenes[i];
+      if (!scene.ctx || (scene.set && !scene.set.failed)) continue;
+      startLoading(scene);
+      return;
+    }
   }
 
   /** Cuts the pack into one Blob per frame as the bytes arrive. */
@@ -263,13 +284,17 @@
     var set = scene.set;
     var center = Math.round(scene.current);
     var ahead = scene.target >= scene.current ? 1 : -1;
-    // The nearest frame that has arrived is kept even when it is far: while
-    // the pack is still on its coarse frames it is all there is to show
-    // (letting it go would decode it again and again).
-    var near = nearestBlob(set, center);
+    // The nearest frames that have arrived on either side are kept even
+    // when they are far: while the pack is still on its coarse frames they
+    // are all there is to show — blended (draw) so the scene still moves —
+    // and letting them go would decode them again and again.
+    var lower = Math.floor(clamp(scene.current, 0, set.count - 1));
+    var below = nearestBlob(set, lower, -1);
+    var above = nearestBlob(set, Math.min(set.count - 1, lower + 1), 1);
     for (var key in set.bitmaps) {
       if (Object.prototype.hasOwnProperty.call(set.bitmaps, key) &&
-          Number(key) !== near && Math.abs(Number(key) - center) > KEEP) {
+          Number(key) !== below && Number(key) !== above &&
+          Math.abs(Number(key) - center) > KEEP) {
         close(set.bitmaps[key]);
         delete set.bitmaps[key];
       }
@@ -286,11 +311,13 @@
       if (set.bitmaps[index] || set.decoding[index] || !set.blobs[index]) continue;
       decode(scene, set, index);
     }
-    // Nothing in the window has arrived yet (the pack is still on its
-    // coarse frames): decode the nearest frame that has.
-    if (near !== -1 && set.decodeActive < DECODES && !set.bitmaps[near] && !set.decoding[near]) {
-      decode(scene, set, near);
-    }
+    // The window has not arrived yet (the pack is still on its coarse
+    // frames): decode the nearest frames that have, on both sides.
+    [below, above].forEach(function (index) {
+      if (index !== -1 && set.decodeActive < DECODES && !set.bitmaps[index] && !set.decoding[index]) {
+        decode(scene, set, index);
+      }
+    });
   }
 
   function decode(scene, set, index) {
@@ -315,18 +342,18 @@
     });
   }
 
-  function nearestBitmap(set, index) {
-    for (var d = 0; d < set.count; d++) {
-      if (set.bitmaps[index - d]) return index - d;
-      if (set.bitmaps[index + d]) return index + d;
+  /** The nearest decoded frame from index, going down (-1) or up (+1); -1 when none. */
+  function nearestBitmap(set, index, direction) {
+    for (var i = index; i >= 0 && i < set.count; i += direction) {
+      if (set.bitmaps[i]) return i;
     }
     return -1;
   }
 
-  function nearestBlob(set, index) {
-    for (var d = 0; d < set.count; d++) {
-      if (set.blobs[index - d]) return index - d;
-      if (set.blobs[index + d]) return index + d;
+  /** The nearest arrived frame from index, going down (-1) or up (+1); -1 when none. */
+  function nearestBlob(set, index, direction) {
+    for (var i = index; i >= 0 && i < set.count; i += direction) {
+      if (set.blobs[i]) return i;
     }
     return -1;
   }
@@ -341,9 +368,13 @@
   }
 
   /**
-   * Draws the frame at the fractional position: frame i, then frame i + 1
-   * on top with the fraction as opacity — no visible steps between frames.
-   * Returns false when nothing is decoded yet.
+   * Draws the frame at the fractional position: the decoded frame at or
+   * below it, then the one above it on top with the position between them
+   * as opacity — no visible steps between frames. Once the pack is in those
+   * are frames i and i + 1; while it is still on its coarse frames they are
+   * the nearest ones that have arrived (frame 16 fading into frame 32), so
+   * the scene moves instead of jumping. Returns false when nothing is
+   * decoded yet.
    */
   function draw(scene) {
     var set = scene.set;
@@ -351,22 +382,20 @@
     var position = clamp(scene.current, 0, set.count - 1);
     var i0 = Math.floor(position);
     var i1 = Math.min(set.count - 1, i0 + 1);
-    var fraction = position - i0;
-    var a = set.bitmaps[i0];
-    var b = set.bitmaps[i1];
-    if (a && b && fraction > 0.01 && i1 !== i0) {
-      ctx.globalAlpha = 1;
-      ctx.drawImage(a, 0, 0, set.w, set.h);
+    var lo = nearestBitmap(set, i0, -1);
+    var hi = nearestBitmap(set, i1, 1);
+    if (lo === -1 && hi === -1) return false;
+    if (lo === -1) lo = hi;
+    if (hi === -1) hi = lo;
+    var fraction = hi > lo ? (position - lo) / (hi - lo) : 0;
+    ctx.globalAlpha = 1;
+    ctx.drawImage(set.bitmaps[lo], 0, 0, set.w, set.h);
+    if (hi !== lo && fraction > 0.01) {
       ctx.globalAlpha = fraction;
-      ctx.drawImage(b, 0, 0, set.w, set.h);
+      ctx.drawImage(set.bitmaps[hi], 0, 0, set.w, set.h);
       ctx.globalAlpha = 1;
-    } else {
-      var shown = a ? i0 : nearestBitmap(set, Math.round(position));
-      if (shown === -1) return false;
-      ctx.globalAlpha = 1;
-      ctx.drawImage(set.bitmaps[shown], 0, 0, set.w, set.h);
-      if (shown !== i0 && shown !== i1) scene.dirty = true; // keep asking for the right frame
     }
+    if (lo !== i0 || hi !== i1) scene.dirty = true; // keep asking for the right frames
     if (!scene.section.classList.contains('is-live')) scene.section.classList.add('is-live');
     return true;
   }

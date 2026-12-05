@@ -235,4 +235,19 @@
     }
     document.dispatchEvent(event);
   }
+
+  /*
+   * sw.js keeps the scenes' frame packs, the photos and the font on the
+   * device between visits (hosts let the browser forget them within
+   * minutes, and the packs are 1.3–3.5 MB each). After load, so the first
+   * pack is not slowed down; not with Data Saver / 2G.
+   */
+  var nav = window.navigator;
+  if (nav && 'serviceWorker' in nav && window.addEventListener && !window.Khotar.saveData()) {
+    window.addEventListener('load', function () {
+      nav.serviceWorker.register('sw.js').catch(function (error) {
+        if (window.console) window.console.warn('sw: ' + error);
+      });
+    });
+  }
 })();
