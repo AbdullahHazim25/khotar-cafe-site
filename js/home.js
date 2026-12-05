@@ -22,7 +22,7 @@
     var setOpen = function (open) {
       header.classList.toggle('nav-open', open);
       toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
-      toggle.setAttribute('aria-label', open ? 'سد القائمة' : 'فتح القائمة');
+      toggle.setAttribute('aria-label', open ? 'إغلاق قائمة التنقل' : 'فتح قائمة التنقل');
     };
     toggle.addEventListener('click', function () {
       setOpen(!header.classList.contains('nav-open'));
@@ -47,7 +47,7 @@
     var paused = K.motionPaused();
     var syncToggle = function () {
       motionToggle.setAttribute('aria-pressed', paused ? 'true' : 'false');
-      motionToggle.title = paused ? 'شغّل الحركة' : 'وقّف الحركة';
+      motionToggle.title = paused ? 'تشغيل الحركة' : 'إيقاف الحركة';
     };
     document.addEventListener('khotar:motion', function (event) {
       paused = event.detail.paused;

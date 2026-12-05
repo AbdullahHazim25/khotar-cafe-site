@@ -2,9 +2,9 @@
   "v": 1,
   "source": "demo",
   "currency": "IQD",
-  "generated_at": 1792359721934,
-  "updated_at": 1792359721934,
-  "menu_since": 1775079721934,
+  "generated_at": 1796464891229,
+  "updated_at": 1796464891229,
+  "menu_since": 1779184891229,
   "head_change_price": 5000,
   "categories": [
     {
@@ -51,9 +51,9 @@
       "requires_flavor": false,
       "sold_out": false,
       "sort": 0,
-      "created_at": 1775079721934,
+      "created_at": 1779184891229,
       "station": "bar",
-      "desc_ar": "استكان مهيّل على الفحم",
+      "desc_ar": "استكان شاي بالهيل على الفحم",
       "photo": "hero-tea-pour"
     },
     {
@@ -66,9 +66,9 @@
       "requires_flavor": false,
       "sold_out": false,
       "sort": 1,
-      "created_at": 1775079721934,
+      "created_at": 1779184891229,
       "station": "bar",
-      "desc_ar": "كجرات حامض، حار أو بارد",
+      "desc_ar": "كجرات حامض، ساخن أو بارد",
       "photo": "karkade-tea"
     },
     {
@@ -81,7 +81,7 @@
       "requires_flavor": false,
       "sold_out": false,
       "sort": 2,
-      "created_at": 1775079721934,
+      "created_at": 1779184891229,
       "station": "bar",
       "desc_ar": "دلّة مع هيل وتمر",
       "photo": "arabic-coffee"
@@ -96,9 +96,9 @@
       "requires_flavor": false,
       "sold_out": false,
       "sort": 3,
-      "created_at": 1775079721934,
+      "created_at": 1779184891229,
       "station": "bar",
-      "desc_ar": "على الرمل، وسط أو زيادة",
+      "desc_ar": "على الرمل، بسكر معتدل أو زائد",
       "photo": "turkish-coffee-pour"
     },
     {
@@ -111,9 +111,9 @@
       "requires_flavor": false,
       "sold_out": false,
       "sort": 4,
-      "created_at": 1775079721934,
+      "created_at": 1779184891229,
       "station": "bar",
-      "desc_ar": "بالحليب، ناعم ودافي",
+      "desc_ar": "بالحليب، ناعم ودافئ",
       "photo": "latte-art"
     },
     {
@@ -126,9 +126,9 @@
       "requires_flavor": false,
       "sold_out": false,
       "sort": 5,
-      "created_at": 1775079721934,
+      "created_at": 1779184891229,
       "station": "bar",
-      "desc_ar": "شوت مركّز، دبل حسب الطلب",
+      "desc_ar": "جرعة مركّزة، ومضاعفة حسب الطلب",
       "photo": "espresso"
     },
     {
@@ -141,7 +141,7 @@
       "requires_flavor": false,
       "sold_out": false,
       "sort": 6,
-      "created_at": 1775079721934,
+      "created_at": 1779184891229,
       "station": "bar",
       "desc_ar": "رغوة كثيفة ورشّة كاكاو",
       "photo": "latte-art"
@@ -156,7 +156,7 @@
       "requires_flavor": false,
       "sold_out": false,
       "sort": 7,
-      "created_at": 1775079721934,
+      "created_at": 1779184891229,
       "station": "bar",
       "desc_ar": "حليب عادي، شوفان أو لوز",
       "photo": "latte-art"
@@ -171,9 +171,9 @@
       "requires_flavor": false,
       "sold_out": true,
       "sort": 8,
-      "created_at": 1775079721934,
+      "created_at": 1779184891229,
       "station": "bar",
-      "desc_ar": "چوكلت دافي وكريمي",
+      "desc_ar": "شوكولاتة دافئة وكريمية",
       "photo": "hot-chocolate"
     },
     {
@@ -186,9 +186,9 @@
       "requires_flavor": false,
       "sold_out": false,
       "sort": 0,
-      "created_at": 1775079721934,
+      "created_at": 1779184891229,
       "station": "bar",
-      "desc_ar": "قنينة باردة",
+      "desc_ar": "زجاجة باردة",
       "photo": null
     },
     {
@@ -201,7 +201,7 @@
       "requires_flavor": false,
       "sold_out": false,
       "sort": 1,
-      "created_at": 1775079721934,
+      "created_at": 1779184891229,
       "station": "bar",
       "desc_ar": "علبة باردة",
       "photo": null
@@ -216,7 +216,7 @@
       "requires_flavor": false,
       "sold_out": false,
       "sort": 2,
-      "created_at": 1775079721934,
+      "created_at": 1779184891229,
       "station": "bar",
       "desc_ar": "علبة باردة",
       "photo": null
@@ -231,7 +231,7 @@
       "requires_flavor": false,
       "sold_out": false,
       "sort": 3,
-      "created_at": 1792100521934,
+      "created_at": 1796205691229,
       "station": "bar",
       "desc_ar": "اسبريسو، حليب، وثلج",
       "photo": "iced-latte"
@@ -246,9 +246,9 @@
       "requires_flavor": false,
       "sold_out": false,
       "sort": 4,
-      "created_at": 1775079721934,
+      "created_at": 1779184891229,
       "station": "bar",
-      "desc_ar": "نعناع، ليمون وصودا",
+      "desc_ar": "نعناع وليمون وصودا",
       "photo": "mojito"
     },
     {
@@ -261,9 +261,9 @@
       "requires_flavor": false,
       "sold_out": false,
       "sort": 5,
-      "created_at": 1775079721934,
+      "created_at": 1779184891229,
       "station": "bar",
-      "desc_ar": "ليمون طازج ونعناع مثروم",
+      "desc_ar": "ليمون طازج ونعناع مفروم",
       "photo": "lemon-mint-pour"
     },
     {
@@ -276,9 +276,9 @@
       "requires_flavor": false,
       "sold_out": false,
       "sort": 6,
-      "created_at": 1775079721934,
+      "created_at": 1779184891229,
       "station": "bar",
-      "desc_ar": "يتعصر قدامك",
+      "desc_ar": "يُعصر أمامك",
       "photo": "juice-squeeze"
     },
     {
@@ -291,9 +291,9 @@
       "requires_flavor": false,
       "sold_out": false,
       "sort": 7,
-      "created_at": 1775079721934,
+      "created_at": 1779184891229,
       "station": "bar",
-      "desc_ar": "فانيلا، چوكلت أو فراولة",
+      "desc_ar": "فانيلا أو شوكولاتة أو فراولة",
       "photo": null
     },
     {
@@ -306,9 +306,9 @@
       "requires_flavor": false,
       "sold_out": false,
       "sort": 0,
-      "created_at": 1775079721934,
+      "created_at": 1779184891229,
       "station": "kitchen",
-      "desc_ar": "طازج كل صبح",
+      "desc_ar": "طازج كل صباح",
       "photo": "croissant"
     },
     {
@@ -321,7 +321,7 @@
       "requires_flavor": false,
       "sold_out": false,
       "sort": 1,
-      "created_at": 1775079721934,
+      "created_at": 1779184891229,
       "station": "kitchen",
       "desc_ar": "مقلية ومقرمشة",
       "photo": null
@@ -336,7 +336,7 @@
       "requires_flavor": false,
       "sold_out": false,
       "sort": 2,
-      "created_at": 1775079721934,
+      "created_at": 1779184891229,
       "station": "kitchen",
       "desc_ar": "شريحة اليوم",
       "photo": "sponge-cake"
@@ -351,7 +351,7 @@
       "requires_flavor": false,
       "sold_out": false,
       "sort": 3,
-      "created_at": 1775079721934,
+      "created_at": 1779184891229,
       "station": "kitchen",
       "desc_ar": "بالتوت",
       "photo": "cheesecake"
@@ -366,9 +366,9 @@
       "requires_flavor": true,
       "sold_out": false,
       "sort": 0,
-      "created_at": 1775079721934,
+      "created_at": 1779184891229,
       "station": "hookah",
-      "desc_ar": "نكهة وحدة على كيفك",
+      "desc_ar": "نكهة واحدة من اختيارك",
       "photo": "hookah-hero"
     },
     {
@@ -381,7 +381,7 @@
       "requires_flavor": true,
       "sold_out": false,
       "sort": 1,
-      "created_at": 1775079721934,
+      "created_at": 1779184891229,
       "station": "hookah",
       "desc_ar": "Love 66 أو Blue Mist",
       "photo": "hookah-coals"
@@ -396,7 +396,7 @@
       "requires_flavor": true,
       "sold_out": false,
       "sort": 2,
-      "created_at": 1775079721934,
+      "created_at": 1779184891229,
       "station": "hookah",
       "desc_ar": "رأس فاكهة طبيعي",
       "photo": "fruit-head-hookah"
@@ -663,7 +663,7 @@
       "is_premium": true,
       "extra_price": 3000,
       "sold_out": false,
-      "created_at": 1792100521934,
+      "created_at": 1796205691229,
       "color": "#4a7fc1"
     },
     {
@@ -678,7 +678,7 @@
       "is_premium": true,
       "extra_price": 3000,
       "sold_out": false,
-      "created_at": 1775079721934,
+      "created_at": 1779184891229,
       "color": "#b23a62"
     },
     {
@@ -693,7 +693,7 @@
       "is_premium": false,
       "extra_price": 0,
       "sold_out": false,
-      "created_at": 1775079721934,
+      "created_at": 1779184891229,
       "color": "#d9475a"
     },
     {
@@ -708,7 +708,7 @@
       "is_premium": false,
       "extra_price": 0,
       "sold_out": true,
-      "created_at": 1775079721934,
+      "created_at": 1779184891229,
       "color": "#3f4fa0"
     },
     {
@@ -723,7 +723,7 @@
       "is_premium": false,
       "extra_price": 0,
       "sold_out": false,
-      "created_at": 1775079721934,
+      "created_at": 1779184891229,
       "color": "#a8323a"
     },
     {
@@ -738,7 +738,7 @@
       "is_premium": false,
       "extra_price": 0,
       "sold_out": false,
-      "created_at": 1775079721934,
+      "created_at": 1779184891229,
       "color": "#ef9a62"
     },
     {
@@ -753,7 +753,7 @@
       "is_premium": false,
       "extra_price": 0,
       "sold_out": false,
-      "created_at": 1775079721934,
+      "created_at": 1779184891229,
       "color": "#d97aa6"
     },
     {
@@ -768,7 +768,7 @@
       "is_premium": false,
       "extra_price": 0,
       "sold_out": false,
-      "created_at": 1775079721934,
+      "created_at": 1779184891229,
       "color": "#6b3fa0"
     },
     {
@@ -783,7 +783,7 @@
       "is_premium": false,
       "extra_price": 0,
       "sold_out": false,
-      "created_at": 1775079721934,
+      "created_at": 1779184891229,
       "color": "#e8c547"
     },
     {
@@ -797,7 +797,7 @@
       "is_premium": false,
       "extra_price": 0,
       "sold_out": false,
-      "created_at": 1775079721934,
+      "created_at": 1779184891229,
       "color": "#7fb69a"
     }
   ],
@@ -808,7 +808,7 @@
       "name_en": "House Mix",
       "is_house_mix": true,
       "extra_price": 0,
-      "created_at": 1775079721934,
+      "created_at": 1779184891229,
       "sold_out": false
     },
     {
@@ -817,7 +817,7 @@
       "name_en": "Two Apples Mint",
       "is_house_mix": false,
       "extra_price": 0,
-      "created_at": 1775079721934,
+      "created_at": 1779184891229,
       "sold_out": false
     }
   ],

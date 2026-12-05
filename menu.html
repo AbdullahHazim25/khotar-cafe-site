@@ -7,12 +7,12 @@
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="theme-color" content="#2b1a12">
 <!-- site-meta: written from config.js by tool/menu_export — edit config.js, then run the export (website/README.md) -->
-<title>المنيو — خطار Khotar Cafe</title>
-<meta name="description" content="منيو خطار (Khotar Cafe): مشروبات ساخنة، مشروبات باردة، حلويات وأكل خفيف، أراكيل — الأسعار بالدينار العراقي.">
+<title>القائمة — خطار Khotar Cafe</title>
+<meta name="description" content="قائمة خطار (Khotar Cafe): مشروبات ساخنة، مشروبات باردة، حلويات وأكل خفيف، أراكيل — الأسعار بالدينار العراقي.">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="خطار">
-<meta property="og:title" content="منيو خطار">
-<meta property="og:description" content="منيو خطار (Khotar Cafe): مشروبات ساخنة، مشروبات باردة، حلويات وأكل خفيف، أراكيل — الأسعار بالدينار العراقي.">
+<meta property="og:title" content="قائمة خطار">
+<meta property="og:description" content="قائمة خطار (Khotar Cafe): مشروبات ساخنة، مشروبات باردة، حلويات وأكل خفيف، أراكيل — الأسعار بالدينار العراقي.">
 <meta property="og:locale" content="ar_IQ">
 <!-- /site-meta -->
 <link rel="icon" href="assets/icon.svg" type="image/svg+xml">
@@ -24,7 +24,7 @@
 <script src="js/menu.js" defer></script>
 </head>
 <body class="menu-page">
-<a class="skip-link" href="#main">تخطَّ للمنيو</a>
+<a class="skip-link" href="#main">تخطَّ إلى القائمة</a>
 
 <header class="menu-header">
   <div class="mh-row">
@@ -34,45 +34,45 @@
       <span class="open-pill" data-open hidden><span class="dot" aria-hidden="true"></span><span data-open-text></span></span>
     </div>
   </div>
-  <p class="mh-sub">المنيو — الأسعار بالدينار العراقي</p>
+  <p class="mh-sub">القائمة — الأسعار بالدينار العراقي</p>
   <div class="search">
-    <label class="visually-hidden" for="search">ابحث بالمنيو</label>
-    <input id="search" type="search" inputmode="search" autocomplete="off" enterkeyhint="search" placeholder="ابحث عن مشروب، حلو، أو نكهة..." data-search>
+    <label class="visually-hidden" for="search">ابحث في القائمة</label>
+    <input id="search" type="search" inputmode="search" autocomplete="off" enterkeyhint="search" placeholder="ابحث عن مشروب أو حلوى أو نكهة…" data-search>
     <svg class="search-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M15.5 15.5 21 21" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
   </div>
 </header>
 
-<nav class="cat-tabs" aria-label="أقسام المنيو" data-tabs-bar hidden>
+<nav class="cat-tabs" aria-label="أقسام القائمة" data-tabs-bar hidden>
   <div class="tabs-scroll" data-tabs></div>
 </nav>
 
 <main id="main" tabindex="-1">
-  <p class="status" data-status role="status">لحظة، دا نحمّل المنيو…</p>
-  <button class="btn btn-outline retry" type="button" data-retry hidden>جرّب مرة ثانية</button>
+  <p class="status" data-status role="status">لحظة، جارٍ تحميل القائمة…</p>
+  <button class="btn btn-outline retry" type="button" data-retry hidden>حاول مرة أخرى</button>
 
   <div class="view-list" data-view="list" hidden>
     <div data-sections></div>
     <a class="flavor-hint" href="#flavors" data-flavor-hint hidden></a>
-    <p class="empty" data-empty hidden>ما لگينا شي بهالاسم — جرّب كلمة ثانية.</p>
+    <p class="empty" data-empty hidden>لم نجد شيئاً بهذا الاسم — جرّب كلمة أخرى.</p>
   </div>
 
   <div class="view-flavors" data-view="flavors" hidden>
     <a class="back-link" href="#" data-back>
       <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
-      رجوع للمنيو
+      العودة إلى القائمة
     </a>
     <section class="flavor-hero" aria-labelledby="flavors-title">
       <img class="flavor-hero-img" data-flavor-hero width="480" height="596" alt="" decoding="async">
       <div class="flavor-hero-copy">
         <h1 id="flavors-title">نكهات الأركيلة</h1>
-        <p>اختار نكهتك، والفحم علينا</p>
+        <p>اختر نكهتك، والفحم علينا</p>
         <p class="flavor-prices" data-hookah-prices></p>
       </div>
     </section>
 
     <div class="tag-filter">
-      <h2 class="small-title">صفّي حسب الذوق</h2>
-      <div class="tag-chips" data-tags role="group" aria-label="صفّي النكهات"></div>
+      <h2 class="small-title">تصفية حسب الذوق</h2>
+      <div class="tag-chips" data-tags role="group" aria-label="تصفية النكهات"></div>
     </div>
 
     <div class="flavors-head">
@@ -80,7 +80,7 @@
       <p class="count" data-flavor-count aria-live="polite"></p>
     </div>
     <ul class="flavor-grid" data-flavors></ul>
-    <p class="empty" data-flavor-empty hidden>ماكو نكهة بهالاختيار.</p>
+    <p class="empty" data-flavor-empty hidden>لا توجد نكهة بهذا الاختيار.</p>
 
     <section class="mixes" data-mixes-section hidden aria-labelledby="mixes-title">
       <h2 class="big-title" id="mixes-title" data-mixes-title>خلطات البيت</h2>
@@ -89,23 +89,23 @@
     </section>
 
     <section class="hookah-options" data-hookah-options hidden aria-labelledby="options-title">
-      <h2 class="small-title" id="options-title">على كيفك</h2>
+      <h2 class="small-title" id="options-title">كما تحب</h2>
       <div class="option-tags" data-hookah-option-list></div>
     </section>
 
     <div class="waiter-box">
       <span class="wb-icon" aria-hidden="true">؟</span>
       <div>
-        <p class="wb-title">اطلب من الويتر</p>
-        <p class="wb-text" data-head-change>گول للويتر شنو تحب ويجهّزلك أركيلتك.</p>
+        <p class="wb-title">اطلب من النادل</p>
+        <p class="wb-text" data-head-change>أخبر النادل بما تفضّله ليحضّر لك أركيلتك.</p>
       </div>
     </div>
   </div>
 </main>
 
 <footer class="menu-footer">
-  <p class="mf-strong">المنيو للعرض فقط — للطلب نادي الويتر</p>
-  <p>الأسعار قابلة للتغيير · <span data-cfg="hoursText">يومياً 4 العصر – 2 بعد نص الليل</span></p>
+  <p class="mf-strong">القائمة للعرض فقط — للطلب نادِ النادل</p>
+  <p>الأسعار قابلة للتغيير · <span data-cfg="hoursText">يومياً من 4 عصراً إلى 2 بعد منتصف الليل</span></p>
   <p class="mf-updated" data-updated hidden></p>
   <p class="mf-links"><a href="index.html">موقع <span data-cfg="nameAr">خطار</span></a> · <a href="tel:+9647725242443" data-cfg-href="tel"><bdi dir="ltr" data-cfg="phoneDisplay">+964 772 524 2443</bdi></a></p>
 </footer>
@@ -117,32 +117,32 @@
     <div class="sheet-photo" data-sheet-photo>
       <img alt="" data-sheet-img width="480" height="300" decoding="async">
       <span class="sheet-badges" data-sheet-badges></span>
-      <button class="sheet-close" type="button" aria-label="سد" data-sheet-close>
+      <button class="sheet-close" type="button" aria-label="إغلاق" data-sheet-close>
         <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
       </button>
     </div>
     <h2 class="sheet-title" id="sheet-title" data-sheet-title></h2>
     <p class="sheet-desc" data-sheet-desc></p>
-    <p class="sheet-soldout" data-sheet-soldout hidden>نفد اليوم — اسأل الويتر عن بديل.</p>
+    <p class="sheet-soldout" data-sheet-soldout hidden>نفد اليوم — اسأل النادل عن بديل.</p>
     <div data-sheet-options></div>
     <div class="qty-row" data-sheet-qty>
       <span class="opt-title">الكمية</span>
       <div class="stepper">
-        <button class="step" type="button" aria-label="نقّص وحدة" data-qty-minus>−</button>
+        <button class="step" type="button" aria-label="إنقاص واحدة" data-qty-minus>−</button>
         <output class="qty" data-qty aria-live="polite">1</output>
-        <button class="step step-plus" type="button" aria-label="زيد وحدة" data-qty-plus>+</button>
+        <button class="step step-plus" type="button" aria-label="زيادة واحدة" data-qty-plus>+</button>
       </div>
     </div>
     <div class="total-row">
       <span>السعر</span>
       <span class="price total" data-sheet-total></span>
     </div>
-    <a class="btn btn-outline btn-block sheet-flavors" href="#flavors" data-sheet-flavors hidden>شوف النكهات</a>
+    <a class="btn btn-outline btn-block sheet-flavors" href="#flavors" data-sheet-flavors hidden>عرض النكهات</a>
     <div class="waiter-box">
       <span class="wb-icon" aria-hidden="true">؟</span>
       <div>
-        <p class="wb-title">اطلب من الويتر</p>
-        <p class="wb-text">هذا المنيو للعرض فقط — وري الويتر اختيارك ويجهّزلك طلبك.</p>
+        <p class="wb-title">اطلب من النادل</p>
+        <p class="wb-text">هذه القائمة للعرض فقط — أطلع النادل على اختيارك ليحضّر لك طلبك.</p>
       </div>
     </div>
   </div>

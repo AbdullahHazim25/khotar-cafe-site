@@ -71,7 +71,7 @@
     var open = K.isOpenNow();
     var pill = $('[data-open]');
     if (open !== null) {
-      $('[data-open-text]').textContent = open ? 'مفتوح الآن' : 'مسدود هسه';
+      $('[data-open-text]').textContent = open ? 'مفتوح الآن' : 'مغلق الآن';
       pill.classList.toggle('is-closed', !open);
       pill.hidden = false;
     }
@@ -235,8 +235,8 @@
   }
 
   function flavorCountText(n) {
-    if (n === 0) return 'ماكو نكهات';
-    return countText(n, 'نكهة وحدة', 'نكهتين', 'نكهات', 'نكهة');
+    if (n === 0) return 'لا توجد نكهات';
+    return countText(n, 'نكهة واحدة', 'نكهتين', 'نكهات', 'نكهة');
   }
 
   // Photos load when they come within 300 px of the screen — the browser's
@@ -450,7 +450,7 @@
     }
     nodes.flavorHint.hidden = flavorMatches === 0;
     if (flavorMatches) {
-      nodes.flavorHint.textContent = 'لگينا ' + flavorCountText(flavorMatches) + ' بالأراكيل — شوفها';
+      nodes.flavorHint.textContent = 'وجدنا ' + flavorCountText(flavorMatches) + ' في الأراكيل — اعرضها';
     }
   }
 
@@ -513,7 +513,7 @@
 
     var head = model.doc.head_change_price;
     if (typeof head === 'number' && head > 0) {
-      nodes.headChange.textContent = 'تبديل الرأس ' + K.formatIqd(head) + ' — گول للويتر شنو تحب ويبدّلك.';
+      nodes.headChange.textContent = 'تبديل الرأس ' + K.formatIqd(head) + ' — أخبر النادل بما تفضّله ليبدّله لك.';
     }
   }
 
@@ -696,9 +696,9 @@
   };
 
   function optionHint(min, max) {
-    if (max <= 1) return min >= 1 ? 'اختار واحد' : 'اختياري';
-    if (min >= 1) return 'اختار من ' + min + ' لحد ' + max;
-    return 'اختياري، لحد ' + max;
+    if (max <= 1) return min >= 1 ? 'اختر واحداً' : 'اختياري';
+    if (min >= 1) return 'اختر من ' + min + ' إلى ' + max;
+    return 'اختياري، حتى ' + max;
   }
 
   /**
@@ -807,7 +807,7 @@
     sheet.options.textContent = '';
     if (item.variants.length) {
       var first = item.variants[0].price;
-      sheet.options.appendChild(optionGroup('الحجم', 'اختار واحد', 'size', 'radio',
+      sheet.options.appendChild(optionGroup('الحجم', 'اختر واحداً', 'size', 'radio',
         item.variants.map(function (v, i) {
           return { label: v.name_ar, delta: v.price - first, checked: i === 0, disabled: raw.sold_out };
         }), updateSheet));
@@ -912,20 +912,20 @@
   function showUpdated(doc) {
     if (typeof doc.generated_at !== 'number') return;
     var d = new Date(doc.generated_at + 3 * 60 * 60 * 1000);
-    var text = 'آخر تحديث للمنيو: ' + d.getUTCDate() + '/' + (d.getUTCMonth() + 1) + '/' + d.getUTCFullYear();
-    if (doc.source === 'demo') text += ' · منيو تجريبي (الأسعار للتجربة)';
+    var text = 'آخر تحديث للقائمة: ' + d.getUTCDate() + '/' + (d.getUTCMonth() + 1) + '/' + d.getUTCFullYear();
+    if (doc.source === 'demo') text += ' · قائمة تجريبية (الأسعار للتجربة)';
     nodes.updated.textContent = text;
     nodes.updated.hidden = false;
   }
 
   function start() {
     nodes.status.hidden = false;
-    nodes.status.textContent = 'لحظة، دا نحمّل المنيو…';
+    nodes.status.textContent = 'لحظة، جارٍ تحميل القائمة…';
     nodes.retry.hidden = true;
     K.loadMenu().then(function (doc) {
       model = buildModel(doc);
       if (!model.categories.length) {
-        nodes.status.textContent = 'المنيو فارغ هسه — اسأل الويتر.';
+        nodes.status.textContent = 'القائمة فارغة حالياً — اسأل النادل.';
         return;
       }
       nodes.status.hidden = true;
@@ -939,7 +939,7 @@
       applySearch();
       route();
     }, function () {
-      nodes.status.textContent = 'ما گدرنا نحمّل المنيو. تأكد من الإنترنت وجرّب مرة ثانية.';
+      nodes.status.textContent = 'تعذّر تحميل القائمة. تأكد من اتصال الإنترنت وحاول مرة أخرى.';
       nodes.retry.hidden = false;
     });
   }
